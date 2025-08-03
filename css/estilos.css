@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #cfcfcf;
+}
+.contenedor{
+    background-color: #cfcfcf;
+    width: 100%;
+    overflow: hidden;
+}   
+.barradebusqueda{
+    background-color: white;
+    width: 540px;
+    height: 40px;
+    position: absolute;
+    z-index: 10;
+    margin: 10px 300px;
+    
+    
+}
+.item1{
+    margin: 10px;
+}
+
+header{
+    background-color: #ffe600;
+    width: 1370px;
+    height: 120px;
+    
+}
+.Logo{
+    float: left;
+    margin: 15px 80px;
+}
+.Aviso{
+    float: right;
+    margin: 15px 110px;
+}
+.menu{
+    float: left;
+    margin: 7px 300px;
+}
+.lista{
+    list-style: none;
+}
+.item{
+    float: left;
+    border: 0px solid #cfcfcf;
+    padding: 3px;
+}
+.item:hover{
+    padding: 1px;
+}
+.link{
+    color: black;
+    text-decoration: none;
+}
+.menu1{
+    float: left;
+    margin: 70px -200px;
+}
+
+.menu3{
+    float: right;
+    margin: -35px 120px;
+}
+main{
+    height: 2000px;
+    background-color: rgb(216, 215, 215);
+}
+.imgBanner{
+    width: 100%;
+    height: 100%;
+}
+.card{
+    width: 12%;
+    float: left;
+    background-color: white;
+    margin: 20px 31px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.superior{
+    background-color: #ffffff;
+    text-align: center;
+    overflow: hidden;
+}
+.imgCard{
+    width: 100%;
+  
+}
+.imgCard:hover{
+    cursor: pointer;
+    opacity: 0.6;
+}
+.tituloCard{
+    color: rgb(0, 0, 0);
+    margin: 10px;
+    font-size: 13px;
+    font-weight: 700;
+}
+.inferior{
+    text-align: center;
+    overflow: hidden;
+}
+.parrafoCard{
+    text-align: justify;
+    padding: 5px;
+    margin: 3px;
+}
+.btnCard{
+    background-color: #b5d4fd;
+    color: rgb(0, 4, 235);
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+}
+
+.btnCard:hover{
+    padding: auto;
+    cursor: pointer;
+    background-color: #97c4ff;
+}
+.Rectangulo{
+    width: 1250px;
+    height: 505px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 870px;
+    margin:5px 45px;
+    border-radius: 1%;
+}
+.card2{
+    width: 14%;
+    float: left;
+    background-color: white;
+    margin: 20px 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.titulo{
+    background-color: white;
+    margin: 10px 10px;
+    width: 300px;
+    height: 20px;
+    text-align: center;
+    overflow: hidden;
+}
+.Rectangulo2{
+    width: 1250px;
+    height: 230px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 1430px;
+    margin:5px 45px;
+    border-radius: 1%;
+}
+.rectanguloSup{
+    width: 100%;
+    height: 90px;
+    background-color: purple;
+    border-radius: 2px;
+    overflow: hidden;
+}
+h1{
+    margin: 30px 20px;
+    color: rgb(255, 255, 255);
+    
+}
+h2{
+    margin: 20px 20px;
+    color: rgb(0, 0, 0);
+   
+}
+.btnSus{
+    background-color: #bbbbbb;
+    color: rgb(255, 255, 255);
+    margin: -60px 30px;
+    float: right;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+}
+.rectanguloInf{
+    width: 100%;
+    height: 140px;
+    background-color: white;
+    position: absolute;
+    top: 90px;
+    border-radius: 2px;
+}
+.parr{
+    margin: -53px 90px;
+}
+.ivi{
+    width: 340px;
+    height: 20px;
+    position: absolute;
+    float: right;
+    margin: 27px 870px;
+}
+
+.cuadrado{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(201, 201, 201);
+    border-radius: 8px;
+    margin: 20px 20px;
+}
+.cuadrado2{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(201, 201, 201);
+    border-radius: 8px;
+    float: right;
+    margin: 15px 400px;
+}
+.Rectangulo3{
+     
+    width: 1250px;
+    height: 250px;
+    background-color: rgb(102, 58, 58);
+    position: absolute;
+    top: 1700px;
+    margin:5px 45px;
+    border-radius: 1%;
+}
+footer{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+}
+.footer {
+    background: #f5f5f5;
+    padding: 30px 20px;
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 20px;
+  }
+  
+  .footer-box {
+    width: 250px;
+    margin: 10px;
+  }
+  
+  .footer-box img {
+    width: 30px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-box h4 {
+    margin: 10px 0 5px;
+    font-size: 16px;
+  }
+  
+  .footer-box p {
+    color: #555;
+    margin: 5px 0;
+  }
+  
+  .footer-box a {
+    color: #3483fa;
+    text-decoration: none;
+    font-size: 13px;
+  }
+  
+  .footer-searches,
+  .footer-alphabet,
+  .footer-bottom {
+    margin-top: 20px;
+    color: #666;
+  }
+  
+  .footer-searches h5 {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .footer-bottom a {
+    color: #666;
+    text-decoration: none;
+    margin: 0 5px;
+    font-size: 13px;
+  }
+  
+  .footer-logos img {
+    height: 25px;
+    margin: 10px 5px 0;
+  }
+  
+
